@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Zainab | AI Student Portfolio</title>
+<meta name="claude:search" content="Personal portfolio of Zainab, an Artificial Intelligence student. A notebook and scrapbook style single page with about, education, skills and contact sections.">
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Caveat:wght@600&family=Karla:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--paper:#f7f5ee;--line:#e4e1d8;--ink:#231d1b;--card:#fffdf7;--mustard:#f2bd35;--burg:#7d213d;--pink:#efb4bd;--green:#b5d6b2;--head:#7d213d;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:calc(70px + env(safe-area-inset-top,0px))}
+body{font:17px/1.65 Karla,system-ui,sans-serif;color:var(--ink);background:var(--paper) repeating-linear-gradient(transparent 0 31px,var(--line) 31px 32px);overflow-x:hidden}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--card);z-index:10}
+nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:9;background:var(--card);border-bottom:1.5px solid var(--ink);display:flex;justify-content:center;flex-wrap:wrap;gap:4px;padding:10px}
+nav a{color:inherit;text-decoration:none;font-weight:700;font-size:.85rem;padding:5px 12px}
+nav a:hover{background:var(--mustard);color:#231d1b}
+section{max-width:960px;margin:auto;padding:80px 22px}
+h1,h2{font-family:Anton,Impact,sans-serif;font-weight:400;line-height:1.1}
+h2{font-size:clamp(2.6rem,7vw,4.2rem);color:var(--head);margin-bottom:34px}
+h3{font-size:1.2rem;line-height:1.3;margin-bottom:6px}
+.hand{font:600 1.6rem/1.2 Caveat,cursive}
+.hero{min-height:85vh;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;gap:18px}
+.name{position:relative;border:2.5px solid #d9603b;border-radius:6px 12px 5px 14px;padding:0 .18em;font-size:clamp(5rem,22vw,13rem);margin:14px 0}
+.sticker{position:absolute;font:600 1.3rem Caveat,cursive;color:#231d1b;padding:2px 14px;border:1.5px solid #231d1b;box-shadow:2px 3px 0 #0002;white-space:nowrap;transition:.2s}
+.sticker:hover{transform:rotate(0) scale(1.08)}
+.s1{top:-18px;left:-46px;background:var(--green);border-radius:30px;rotate:-8deg}
+.s2{bottom:-14px;right:-40px;background:var(--pink);rotate:6deg}
+.s3{top:-24px;right:-28px;background:var(--mustard);border-radius:50%;padding:10px;rotate:12deg}
+.tag{font-size:clamp(1.3rem,3.6vw,2rem);font-weight:700;line-height:1.3;max-width:640px}
+.intro{max-width:480px}
+.btn{display:inline-block;background:var(--mustard);color:#231d1b;border:2px solid #231d1b;box-shadow:5px 5px 0 var(--burg);padding:12px 24px;font-weight:700;text-decoration:none;transition:.2s;overflow-wrap:anywhere}
+.btn:hover{transform:translate(2px,2px);box-shadow:3px 3px 0 var(--burg)}
+a:focus-visible{outline:3px solid #d9603b;outline-offset:3px}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:40px;align-items:center}
+.card{position:relative;background:var(--card);border:1.5px solid var(--ink);box-shadow:5px 6px 0 #0001;padding:26px;transition:transform .2s}
+.card:hover{transform:translateY(-4px) rotate(-.6deg)}
+.tape::before{content:"";position:absolute;top:-13px;left:50%;width:100px;height:26px;translate:-50%;rotate:-3deg;background:#f2bd3599}
+.quote{display:inline-block;margin-top:24px;background:var(--mustard);color:#231d1b;padding:4px 16px;rotate:-2deg;font-size:2rem}
+.photo{max-width:320px;width:100%;margin:auto;rotate:3deg}
+pre{background:#231d1b;color:#f6efe2;padding:22px 16px;font:14px/1.8 ui-monospace,monospace;overflow-x:auto;margin-bottom:12px}
+.label{display:inline-block;padding:1px 12px;border:1px solid #231d1b;color:#231d1b;background:var(--green);font-weight:700;font-size:.85rem;margin-bottom:12px}
+.pink{background:var(--pink)}.yellow{background:var(--mustard)}
+ul{list-style:none;display:flex;flex-wrap:wrap;gap:10px}
+li{border:1.5px solid #231d1b;color:#231d1b;padding:5px 12px;font-weight:700;font-size:.92rem;box-shadow:2px 2px 0 #0002;transition:.2s}
+li:nth-child(odd){rotate:-1.5deg}li:nth-child(even){rotate:1.5deg}
+li:hover{rotate:0deg;translate:0 -3px}
+.skills{align-items:start}
+.contact{text-align:center}
+.links{display:flex;flex-wrap:wrap;justify-content:center;gap:26px;margin:30px 0}
+footer{text-align:center;padding:24px;border-top:1.5px solid var(--ink)}
+@media(max-width:600px){section{padding:60px 18px}.s1{left:-12px;top:-28px}.s2{right:-8px;bottom:-24px}.s3{right:-10px;top:-34px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+</style>
+</head>
+<body>
+<nav aria-label="Main"><a href="#home">★ Home</a><a href="#about">About</a><a href="#education">Education</a><a href="#learning">Learning</a><a href="#contact">Contact</a></nav>
+<main>
+<section class="hero" id="home">
+  <p class="hand">HELLO, I'M</p>
+  <h1 class="name">ZAINAB<span class="sticker s1">curious mind</span><span class="sticker s2">learning in progress</span><span class="sticker s3" aria-hidden="true">✿</span></h1>
+  <p class="tag">Artificial Intelligence Student | Aspiring Developer</p>
+  <p class="intro">Exploring technology, learning to code, and building my foundation in the world of AI.</p>
+  <a class="btn" href="#about">GET TO KNOW ME</a>
+</section>
+
+<section id="about">
+  <h2>ABOUT ME</h2>
+  <div class="two">
+    <div>
+      <p>I'm an Artificial Intelligence undergraduate at the University of Engineering and Technology, Lahore. I'm interested in programming, technology, and understanding how intelligent systems work. Currently, I'm developing my programming and web development skills while exploring different areas of computer science. I enjoy learning new concepts, experimenting with code, and gradually building my technical foundation.</p>
+      <p class="hand quote">Curious mind. Beginner coder. Always learning.</p>
+    </div>
+    <figure class="card tape photo">
+<pre>#include &lt;iostream&gt;
+
+int main() {
+  std::cout &lt;&lt; "Hello, world!";
+  return 0;
+}</pre>
+      <figcaption class="hand">where it all starts ✎</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section id="education">
+  <h2>MY EDUCATION</h2>
+  <div class="two">
+    <article class="card tape"><span class="label yellow">Currently Studying</span><h3>🎓 University Education</h3><p><b>BS Artificial Intelligence (BS AI)</b><br>University of Engineering and Technology (UET), Lahore</p></article>
+    <article class="card tape"><span class="label">Completed</span><h3>📚 Intermediate Education</h3><p><b>Intermediate</b><br>Queen Mary College, Lahore</p></article>
+  </div>
+</section>
+
+<section id="learning">
+  <h2>WHAT I'M LEARNING</h2>
+  <div class="two skills">
+    <div class="card"><h3>Programming</h3><span class="label pink">Beginner and learning</span>
+      <ul><li class="pink">C++ – Beginner</li><li class="pink">Programming Fundamentals</li><li class="yellow">Object-Oriented Programming – Learning</li><li class="pink">Basic Problem Solving</li><li class="pink">Debugging Basics</li></ul></div>
+    <div class="card"><h3>Web Development</h3><span class="label">Foundations</span>
+      <ul><li class="label">HTML</li><li class="label">CSS</li><li class="pink">JavaScript – Beginner</li><li class="label">Basic Web Page Development</li><li class="label">Responsive Design Fundamentals</li></ul></div>
+    <div class="card"><h3>Tools &amp; Technical Knowledge</h3><span class="label yellow">Familiar with</span>
+      <ul><li class="yellow">Visual Studio Code</li><li class="yellow">Basic understanding of AI concepts</li><li class="yellow">Programming environments and compilers</li></ul></div>
+  </div>
+</section>
+
+<section id="contact" class="contact">
+  <h2>LET'S CONNECT</h2>
+  <p class="hand">Have something interesting to discuss? Let's connect!</p>
+  <div class="links">
+    <a class="btn" href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=zainiiixo@gmail.com" target="_blank" rel="noopener">✉ Email: zainiiixo@gmail.com</a>
+    <a class="btn" href="https://www.linkedin.com/in/zainab-nafees-84b8a63a1" target="_blank" rel="noopener">LinkedIn: Zainab Nafees</a>
+  </div>
+</section>
+</main>
+<footer class="hand">Zainab, still learning, one page at a time ♡</footer>
+</body>
+</html>
