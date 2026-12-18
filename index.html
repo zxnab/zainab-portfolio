@@ -1,117 +1,290 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
+<title>Zainab Nafees – Portfolio</title>
+<meta name="claude:search" content="Personal portfolio of Zainab Nafees, a BS Artificial Intelligence student at UET Lahore. Scrolling single page with about, education, skills, interests, four projects and contact links. Retro editorial look on mathematics graph paper with browser-window navigation, pastel sticky tags and scrapbook cards.">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Zainab | AI Student Portfolio</title>
-<meta name="claude:search" content="Personal portfolio of Zainab, an Artificial Intelligence student. A notebook and scrapbook style single page with about, education, skills and contact sections.">
-<link href="https://fonts.googleapis.com/css2?family=Anton&family=Caveat:wght@600&family=Karla:wght@400;700&display=swap" rel="stylesheet">
+<meta name="color-scheme" content="light">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Bebas+Neue&family=Caveat:wght@600&family=DM+Sans:wght@400;500;700&family=Oswald:wght@500;600&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
 <style>
-:root{color-scheme:light;--paper:#f7f5ee;--line:#e4e1d8;--ink:#231d1b;--card:#fffdf7;--mustard:#f2bd35;--burg:#7d213d;--pink:#efb4bd;--green:#b5d6b2;--head:#7d213d;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
-*{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth;scroll-padding-top:calc(70px + env(safe-area-inset-top,0px))}
-body{font:17px/1.65 Karla,system-ui,sans-serif;color:var(--ink);background:var(--paper) repeating-linear-gradient(transparent 0 31px,var(--line) 31px 32px);overflow-x:hidden}
-body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--card);z-index:10}
-nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:9;background:var(--card);border-bottom:1.5px solid var(--ink);display:flex;justify-content:center;flex-wrap:wrap;gap:4px;padding:10px}
-nav a{color:inherit;text-decoration:none;font-weight:700;font-size:.85rem;padding:5px 12px}
-nav a:hover{background:var(--mustard);color:#231d1b}
-section{max-width:960px;margin:auto;padding:80px 22px}
-h1,h2{font-family:Anton,Impact,sans-serif;font-weight:400;line-height:1.1}
-h2{font-size:clamp(2.6rem,7vw,4.2rem);color:var(--head);margin-bottom:34px}
-h3{font-size:1.2rem;line-height:1.3;margin-bottom:6px}
-.hand{font:600 1.6rem/1.2 Caveat,cursive}
-.hero{min-height:85vh;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;gap:18px}
-.name{position:relative;border:2.5px solid #d9603b;border-radius:6px 12px 5px 14px;padding:0 .18em;font-size:clamp(5rem,22vw,13rem);margin:14px 0}
-.sticker{position:absolute;font:600 1.3rem Caveat,cursive;color:#231d1b;padding:2px 14px;border:1.5px solid #231d1b;box-shadow:2px 3px 0 #0002;white-space:nowrap;transition:.2s}
-.sticker:hover{transform:rotate(0) scale(1.08)}
-.s1{top:-18px;left:-46px;background:var(--green);border-radius:30px;rotate:-8deg}
-.s2{bottom:-14px;right:-40px;background:var(--pink);rotate:6deg}
-.s3{top:-24px;right:-28px;background:var(--mustard);border-radius:50%;padding:10px;rotate:12deg}
-.tag{font-size:clamp(1.3rem,3.6vw,2rem);font-weight:700;line-height:1.3;max-width:640px}
-.intro{max-width:480px}
-.btn{display:inline-block;background:var(--mustard);color:#231d1b;border:2px solid #231d1b;box-shadow:5px 5px 0 var(--burg);padding:12px 24px;font-weight:700;text-decoration:none;transition:.2s;overflow-wrap:anywhere}
-.btn:hover{transform:translate(2px,2px);box-shadow:3px 3px 0 var(--burg)}
-a:focus-visible{outline:3px solid #d9603b;outline-offset:3px}
-.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:40px;align-items:center}
-.card{position:relative;background:var(--card);border:1.5px solid var(--ink);box-shadow:5px 6px 0 #0001;padding:26px;transition:transform .2s}
-.card:hover{transform:translateY(-4px) rotate(-.6deg)}
-.tape::before{content:"";position:absolute;top:-13px;left:50%;width:100px;height:26px;translate:-50%;rotate:-3deg;background:#f2bd3599}
-.quote{display:inline-block;margin-top:24px;background:var(--mustard);color:#231d1b;padding:4px 16px;rotate:-2deg;font-size:2rem}
-.photo{max-width:320px;width:100%;margin:auto;rotate:3deg}
-pre{background:#231d1b;color:#f6efe2;padding:22px 16px;font:14px/1.8 ui-monospace,monospace;overflow-x:auto;margin-bottom:12px}
-.label{display:inline-block;padding:1px 12px;border:1px solid #231d1b;color:#231d1b;background:var(--green);font-weight:700;font-size:.85rem;margin-bottom:12px}
-.pink{background:var(--pink)}.yellow{background:var(--mustard)}
-ul{list-style:none;display:flex;flex-wrap:wrap;gap:10px}
-li{border:1.5px solid #231d1b;color:#231d1b;padding:5px 12px;font-weight:700;font-size:.92rem;box-shadow:2px 2px 0 #0002;transition:.2s}
-li:nth-child(odd){rotate:-1.5deg}li:nth-child(even){rotate:1.5deg}
-li:hover{rotate:0deg;translate:0 -3px}
-.skills{align-items:start}
-.contact{text-align:center}
-.links{display:flex;flex-wrap:wrap;justify-content:center;gap:26px;margin:30px 0}
-footer{text-align:center;padding:24px;border-top:1.5px solid var(--ink)}
-@media(max-width:600px){section{padding:60px 18px}.s1{left:-12px;top:-28px}.s2{right:-8px;bottom:-24px}.s3{right:-10px;top:-34px}}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+:root{--bg:#F7F7F3;--grid:#D8D8D5;--ink:#171717;--y:#F5E66D;--p:#F2A6B8;--g:#A8D8C0;--b:#A9C9F2;--r:16px;color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+*,*::before,*::after{box-sizing:inherit}
+html{scroll-behavior:smooth;scroll-padding-top:calc(env(safe-area-inset-top,0px) + 70px);background:var(--bg);color-scheme:light}
+body{margin:0;font:16px/1.65 'DM Sans',sans-serif;color:var(--ink);background-color:var(--bg);background-image:linear-gradient(var(--grid) 1px,transparent 1px),linear-gradient(90deg,var(--grid) 1px,transparent 1px);background-size:24px 24px;overflow-x:hidden}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:30}
+a{color:inherit}
+.bar{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;max-width:1100px;margin:10px auto 0;width:calc(100% - 24px);background:#fff;border:1.5px solid var(--ink);border-radius:14px;display:flex;align-items:center;gap:10px;padding:7px 12px;font:700 11px 'Space Mono',monospace}
+.dots{display:flex;gap:5px}.dots i{width:11px;height:11px;border-radius:50%;border:1.5px solid var(--ink)}
+.dots i:nth-child(1){background:var(--p)}.dots i:nth-child(2){background:var(--y)}.dots i:nth-child(3){background:var(--g)}
+.bar nav{display:flex;gap:2px;margin-left:auto}
+.bar nav a{text-decoration:none;padding:4px 9px;border-radius:8px;transition:background .2s}
+.bar nav a+a{border-left:1px solid #ddd;border-radius:0 8px 8px 0}
+.bar nav a:hover{background:#eee}.bar nav a.on{background:var(--y);border-radius:8px}
+.burger{display:none;margin-left:auto;font:700 11px 'Space Mono';background:var(--y);border:1.5px solid var(--ink);border-radius:8px;padding:3px 10px;cursor:pointer}
+@media(max-width:860px){.burger{display:block}.bar nav{display:none;position:absolute;top:calc(100% + 6px);left:0;right:0;background:#fff;border:1.5px solid var(--ink);border-radius:14px;flex-direction:column;padding:8px}.bar nav.open{display:flex}.bar nav a,.bar nav a+a{border:0;border-radius:8px;padding:9px 12px}}
+section{max-width:1100px;margin:0 auto;padding:64px 18px 40px;position:relative}
+.lbl{font:700 11px 'Space Mono',monospace;letter-spacing:.06em;text-transform:uppercase}
+.hand{font:600 22px 'Caveat',cursive;transform:rotate(-3deg);display:inline-block}
+h2.h{font:400 clamp(3.6rem,13vw,8.5rem)/.9 'Bebas Neue',sans-serif;margin:6px 0 24px;letter-spacing:.01em}
+.tag{display:inline-block;font:700 11px 'Space Mono',monospace;text-transform:uppercase;padding:4px 10px;border-radius:8px;background:var(--y);border:1.5px solid var(--ink);transform:rotate(-2deg);margin:3px 4px 3px 0;white-space:nowrap}
+.tag:nth-child(even){transform:rotate(1.5deg)}.p{background:var(--p)}.g{background:var(--g)}.b{background:var(--b)}.y{background:var(--y)}
+.card{background:#fff;border:1.5px solid var(--ink);border-radius:var(--r);padding:20px;position:relative}
+.tape{position:absolute;top:-10px;left:50%;width:70px;height:20px;background:rgba(245,230,109,.8);transform:translateX(-50%) rotate(-3deg);border-radius:3px}
+/* hero */
+#home{min-height:92vh;display:grid;grid-template-columns:1.1fr .9fr;gap:30px;align-items:center}
+.nameBox{position:relative;display:inline-block;border:2px solid #e0503f;border-radius:14px;padding:0 22px;margin:34px 0 18px}
+.nameBox::before,.nameBox::after{content:"";position:absolute;width:9px;height:9px;background:#fff;border:1.5px solid #e0503f;border-radius:2px}
+.nameBox::before{top:-6px;left:-6px}.nameBox::after{bottom:-6px;right:-6px}
+.name{font:400 clamp(5.5rem,20vw,13.5rem)/.9 'Bebas Neue',sans-serif;margin:0;padding-top:.04em}
+.nameBox .tag{position:absolute}
+.lead{font:400 clamp(1.8rem,4vw,2.9rem)/1.05 'Oswald',sans-serif;font-weight:600;margin:0 0 10px;text-transform:none}
+.btn{display:inline-block;margin-top:18px;background:var(--ink);color:#fff;text-decoration:none;font:700 12px 'Space Mono';padding:12px 18px;border-radius:12px;transition:transform .2s,background .2s}
+.btn:hover{transform:translate(-2px,-3px) rotate(-1deg);background:#333}
+.ed{background:#1f1f1f;border-radius:14px;border:2px solid var(--ink);box-shadow:8px 8px 0 var(--b);transform:rotate(2deg);transition:transform .4s;max-width:430px;margin:auto;position:relative}
+.ed:hover{transform:rotate(0)}
+.ed .top{display:flex;gap:6px;padding:10px 12px;background:#e9e9e4;border-radius:12px 12px 0 0;border-bottom:2px solid var(--ink);align-items:center;font:700 10px 'Space Mono'}
+.ed .top i{width:10px;height:10px;border-radius:50%;background:var(--p)}.ed .top i+i{background:var(--y)}.ed .top i+i+i{background:var(--g)}
+.ed pre{margin:0;padding:16px;font:400 clamp(11px,2.6vw,13.5px)/1.7 'Space Mono',monospace;color:#eee;overflow-x:auto}
+.k{color:#F2A6B8}.s{color:#A8D8C0}.f{color:#F5E66D}.c{color:#A9C9F2}
+.note{position:absolute;font:600 20px/1.1 'Caveat';background:var(--y);padding:8px 12px;border-radius:8px;box-shadow:2px 3px 0 rgba(0,0,0,.2)}
+.ico{position:absolute;width:46px;height:46px;border-radius:12px;border:1.5px solid var(--ink);background:#fff;display:grid;place-items:center;transition:transform .3s}
+.ico:hover{transform:rotate(12deg) scale(1.1)}
+@media(max-width:860px){#home{grid-template-columns:1fr}.nameBox .tag{display:none}}
+/* about */
+.about{display:grid;grid-template-columns:1.3fr .7fr;gap:34px;align-items:start}
+.about p{margin:0 0 14px;max-width:62ch}
+.paper{background:#1f1f1f;color:#eee;border:2px solid var(--ink);border-radius:var(--r);padding:18px;transform:rotate(-2deg);font:400 12px/1.7 'Space Mono';box-shadow:6px 6px 0 var(--p);position:relative}
+.paper pre{margin:0;overflow-x:auto}
+@media(max-width:860px){.about{grid-template-columns:1fr}}
+/* education */
+.edu{display:grid;grid-template-columns:110px 1fr;gap:20px;padding:26px 0;border-top:2px solid var(--ink)}
+.edu .n{font:400 6rem/.85 'Anton',sans-serif}
+.edu h3{font:600 clamp(1.5rem,3.4vw,2.2rem)/1.1 'Oswald';margin:0 0 8px}
+.edu p{max-width:60ch;margin:8px 0}
+@media(max-width:600px){.edu{grid-template-columns:1fr}.edu .n{font-size:4rem}}
+/* skills */
+.grid4{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:22px}
+.grid4 .card{transition:transform .3s}.grid4 .card:nth-child(odd){transform:rotate(-1deg)}.grid4 .card:nth-child(even){transform:rotate(1deg)}
+.grid4 .card:hover{transform:rotate(0) translateY(-4px)}
+.grid4 h3{font:400 2rem/1 'Anton';margin:10px 0 6px;letter-spacing:.02em}
+.lg{display:inline-flex;align-items:center;gap:5px;font:700 11px 'Space Mono';border-radius:8px;padding:3px 9px 3px 4px;margin:3px 3px 3px 0;border:1.5px solid var(--ink)}
+.lg svg{width:20px;height:20px}
+.big{width:54px;height:54px}
+/* interests */
+.coll{display:grid;grid-template-columns:repeat(12,1fr);gap:22px}
+.coll .card{grid-column:span 6;transition:transform .3s}
+.coll .card:nth-child(1){grid-column:span 7;transform:rotate(-1.5deg)}.coll .card:nth-child(2){grid-column:span 5;margin-top:34px;transform:rotate(1.5deg)}
+.coll .card:nth-child(3){grid-column:span 5;transform:rotate(1deg)}.coll .card:nth-child(4){grid-column:span 7;margin-top:26px;transform:rotate(-1deg)}
+.coll .card:hover{transform:rotate(0) scale(1.02)}
+.coll h3{font:400 2.4rem/1 'Bebas Neue';margin:10px 0 4px}
+.coll svg.v{width:100%;height:auto;max-height:150px;border-radius:10px}
+@media(max-width:700px){.coll .card,.coll .card:nth-child(n){grid-column:1/-1;margin-top:0}}
+/* projects */
+.proj{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:24px}
+.pj{border:2px solid var(--ink);border-radius:20px;padding:16px;transition:transform .3s,box-shadow .3s;position:relative;box-shadow:6px 6px 0 var(--sh)}
+.pj:hover{transform:translate(-4px,-6px) rotate(-.6deg);box-shadow:10px 12px 0 var(--sh)}
+.pj.k1{background:var(--ink);color:#fff;--sh:var(--b)}.pj.k1 .num{color:var(--y)}.pj.k1 .tag{color:var(--ink)}
+.pj.k2{background:var(--y);--sh:var(--p)}.pj.k2 .num{color:#E0503F}
+.pj.k3{background:#DDF0E5;--sh:var(--y)}.pj.k3 .num{color:#2a8a5e}
+.pj.k4{background:var(--p);--sh:var(--b)}.pj.k4 .num{color:#fff;-webkit-text-stroke:2px var(--ink)}
+.pj svg{width:100%;height:auto;border-radius:12px;border:2px solid var(--ink);display:block;background:#fff}
+.pj .num{font:400 4rem/1 'Anton';float:right;opacity:.9}
+.pj h3{font:400 clamp(1.9rem,4vw,2.6rem)/1 'Bebas Neue';margin:14px 0 4px;letter-spacing:.02em}
+.pj .cat{font:700 11px 'Space Mono'}.pj p{margin:8px 0 12px;font-size:15px}
+/* contact */
+#contact{text-align:center}
+.smile{width:110px;height:110px;animation:bob 3s ease-in-out infinite}
+@keyframes bob{50%{transform:translateY(-8px) rotate(4deg)}}
+.cta{display:flex;flex-wrap:wrap;gap:18px;justify-content:center;margin:26px 0}
+.link{display:flex;align-items:center;gap:12px;text-decoration:none;background:#fff;border:1.5px solid var(--ink);border-radius:16px;padding:14px 20px;font-weight:700;transition:transform .25s,box-shadow .25s;text-align:left}
+.link:hover{transform:translateY(-4px) rotate(-1deg);box-shadow:5px 6px 0 var(--b)}
+.link svg{width:36px;height:36px;flex:none}.link small{display:block;font:700 10px 'Space Mono';opacity:.6}
+.thanks{font:400 clamp(2.2rem,7vw,4.4rem)/1 'Bebas Neue';margin:40px 0 4px}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
 </style>
 </head>
 <body>
-<nav aria-label="Main"><a href="#home">★ Home</a><a href="#about">About</a><a href="#education">Education</a><a href="#learning">Learning</a><a href="#contact">Contact</a></nav>
-<main>
-<section class="hero" id="home">
-  <p class="hand">HELLO, I'M</p>
-  <h1 class="name">ZAINAB<span class="sticker s1">curious mind</span><span class="sticker s2">learning in progress</span><span class="sticker s3" aria-hidden="true">✿</span></h1>
-  <p class="tag">Artificial Intelligence Student | Aspiring Developer</p>
-  <p class="intro">Exploring technology, learning to code, and building my foundation in the world of AI.</p>
-  <a class="btn" href="#about">GET TO KNOW ME</a>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<symbol id="py" viewBox="0 0 48 48"><path fill="#3776AB" d="M24 4c-7 0-8 2-8 5v4h9v2H11c-4 0-6 3-6 8s2 8 6 8h4v-5c0-4 3-6 6-6h9c3 0 5-2 5-5V9c0-3-5-5-11-5z"/><path fill="#FFD43B" d="M24 44c7 0 8-2 8-5v-4h-9v-2h14c4 0 6-3 6-8s-2-8-6-8h-4v5c0 4-3 6-6 6h-9c-3 0-5 2-5 5v9c0 3 5 5 11 5z"/><circle cx="19" cy="9" r="1.7" fill="#fff"/><circle cx="29" cy="39" r="1.7" fill="#fff"/></symbol>
+<symbol id="c" viewBox="0 0 48 48"><path fill="#5C6BC0" d="M24 3l18 10v22L24 45 6 35V13z"/><text x="24" y="31" text-anchor="middle" font-family="Arial" font-weight="700" font-size="20" fill="#fff">C</text></symbol>
+<symbol id="cpp" viewBox="0 0 48 48"><path fill="#00599C" d="M24 3l18 10v22L24 45 6 35V13z"/><text x="24" y="30" text-anchor="middle" font-family="Arial" font-weight="700" font-size="14" fill="#fff">C++</text></symbol>
+<symbol id="html" viewBox="0 0 48 48"><path fill="#E34F26" d="M8 4h32l-3 34-13 6-13-6z"/><path fill="#EF652A" d="M24 8v32l10-4.500 2.500-28z"/><text x="24" y="30" text-anchor="middle" font-family="Arial" font-weight="700" font-size="19" fill="#fff">5</text></symbol>
+<symbol id="css" viewBox="0 0 48 48"><path fill="#1572B6" d="M8 4h32l-3 34-13 6-13-6z"/><path fill="#33A9DC" d="M24 8v32l10-4.500 2.500-28z"/><text x="24" y="30" text-anchor="middle" font-family="Arial" font-weight="700" font-size="19" fill="#fff">3</text></symbol>
+<symbol id="js" viewBox="0 0 48 48"><rect x="4" y="4" width="40" height="40" rx="6" fill="#F7DF1E"/><text x="40" y="40" text-anchor="end" font-family="Arial" font-weight="700" font-size="19" fill="#222">JS</text></symbol>
+</defs></svg>
+
+<header class="bar">
+  <span class="dots"><i></i><i></i><i></i></span>
+  <button class="burger" id="bg" aria-label="Menu" aria-expanded="false">MENU</button>
+  <nav id="nv">
+    <a href="#home" class="on">HOME</a><a href="#about">ABOUT</a><a href="#education">EDUCATION</a><a href="#skills">SKILLS</a><a href="#interests">INTERESTS</a><a href="#projects">PROJECTS</a><a href="#contact">CONTACT</a>
+  </nav>
+</header>
+
+<section id="home">
+  <div>
+    <span class="hand">hello, world! —</span>
+    <div class="nameBox">
+      <h1 class="name">ZAINAB</h1>
+      <span class="tag p" style="top:-16px;right:-60px">BS Artificial Intelligence</span>
+      <span class="tag g" style="bottom:-14px;left:-30px">Based in Lahore</span>
+      <span class="tag b" style="top:48%;right:-92px">Creative thinker</span>
+    </div>
+    <p class="lead">I explore technology, build things with code, and turn ideas into reality.</p>
+    <p style="max-width:48ch;margin:0">An Artificial Intelligence student with an interest in programming, design, and creative problem-solving.</p>
+    <span class="tag y" style="margin-top:14px">Exploring technology</span>
+    <br><a class="btn" href="#projects">EXPLORE MY WORK →</a>
+  </div>
+  <div style="position:relative;padding:30px 10px 40px">
+    <div class="ed">
+      <div class="top"><i></i><i></i><i></i><span style="margin-left:8px">zainab.py</span></div>
+<pre><span class="k">class</span> <span class="f">Zainab</span>:
+    interests = [
+        <span class="s">"Artificial Intelligence"</span>,
+        <span class="s">"Programming"</span>,
+        <span class="s">"Creative Design"</span>
+    ]
+
+    <span class="k">def</span> <span class="f">keep_learning</span>(<span class="c">self</span>):
+        <span class="k">return</span> <span class="s">"Building something new."</span></pre>
+    </div>
+    <span class="note" style="top:-6px;left:0;transform:rotate(-5deg)">my little corner<br>of the internet</span>
+    <span class="ico" style="right:-4px;top:20px"><svg width="30" height="30"><use href="#py"/></svg></span>
+    <span class="ico" style="left:6px;bottom:0;background:var(--g)"><b style="font:700 15px 'Space Mono'">&lt;/&gt;</b></span>
+    <span class="ico" style="right:30px;bottom:-10px;background:var(--p)"><b style="font:700 20px 'Space Mono'">{ }</b></span>
+  </div>
 </section>
 
 <section id="about">
-  <h2>ABOUT ME</h2>
-  <div class="two">
-    <div>
-      <p>I'm an Artificial Intelligence undergraduate at the University of Engineering and Technology, Lahore. I'm interested in programming, technology, and understanding how intelligent systems work. Currently, I'm developing my programming and web development skills while exploring different areas of computer science. I enjoy learning new concepts, experimenting with code, and gradually building my technical foundation.</p>
-      <p class="hand quote">Curious mind. Beginner coder. Always learning.</p>
+  <span class="lbl">who’s this?</span>
+  <h2 class="h">ABOUT ME</h2>
+  <div class="about">
+    <div class="card" style="background:rgba(255,255,255,.85)">
+      <span class="tape"></span>
+      <p>Hi, I’m Zainab Nafees, an Artificial Intelligence student at the University of Engineering and Technology, Lahore.</p>
+      <p>I’m currently building my foundation in programming, computer science, and artificial intelligence while exploring how technology can be used to solve real-world problems.</p>
+      <p>I enjoy learning through practical projects and experimenting with different areas of technology. From developing software and creating small games to working with electronic circuits, I like understanding how things work and bringing ideas to life.</p>
+      <p>Beyond programming, I have a creative side that draws me towards painting, photography, and visual design. I enjoy combining creativity with logical thinking and discovering new ways to express ideas.</p>
+      <p style="margin:0">I’m always curious, continuously learning, and excited to explore what I can create next.</p>
     </div>
-    <figure class="card tape photo">
-<pre>#include &lt;iostream&gt;
+    <div>
+      <div class="paper"><span class="tape"></span><pre><span class="k">class</span> <span class="f">Zainab</span>:
+    interests = [
+        <span class="s">"Artificial Intelligence"</span>,
+        <span class="s">"Programming"</span>,
+        <span class="s">"Creative Design"</span>
+    ]
 
-int main() {
-  std::cout &lt;&lt; "Hello, world!";
-  return 0;
-}</pre>
-      <figcaption class="hand">where it all starts ✎</figcaption>
-    </figure>
+    <span class="k">def</span> <span class="f">keep_learning</span>(<span class="c">self</span>):
+        <span class="k">return</span> <span class="s">"Building something new."</span></pre></div>
+      <div style="margin-top:26px"><span class="tag y">AI Student</span><span class="tag g">Programming</span><span class="tag p">Creative Thinking</span><span class="tag b">Problem Solving</span></div>
+    </div>
   </div>
 </section>
 
 <section id="education">
-  <h2>MY EDUCATION</h2>
-  <div class="two">
-    <article class="card tape"><span class="label yellow">Currently Studying</span><h3>🎓 University Education</h3><p><b>BS Artificial Intelligence (BS AI)</b><br>University of Engineering and Technology (UET), Lahore</p></article>
-    <article class="card tape"><span class="label">Completed</span><h3>📚 Intermediate Education</h3><p><b>Intermediate</b><br>Queen Mary College, Lahore</p></article>
+  <span class="lbl">where I’ve studied</span>
+  <h2 class="h">EDUCATION</h2>
+  <div class="edu"><div class="n">01</div><div>
+    <span class="tag g">Intermediate</span>
+    <h3>QUEEN MARY COLLEGE</h3>
+    <p>Completed my Intermediate education at Queen Mary College, building the academic foundation for my further studies.</p>
+  </div></div>
+  <div class="edu" style="border-bottom:2px solid var(--ink)"><div class="n">02</div><div>
+    <span class="tag y">BS Artificial Intelligence</span><span class="tag p">Currently pursuing</span>
+    <h3>UNIVERSITY OF ENGINEERING AND TECHNOLOGY (UET), LAHORE</h3>
+    <p style="font-weight:700;margin-bottom:0">Bachelor of Science in Artificial Intelligence (BS AI)</p>
+    <p>Currently pursuing a bachelor’s degree in Artificial Intelligence, exploring programming, computing concepts, intelligent systems, and practical applications of technology.</p>
+  </div></div>
+</section>
+
+<section id="skills">
+  <span class="hand">things I enjoy doing</span>
+  <h2 class="h">WHAT I DO</h2>
+  <div class="grid4">
+    <div class="card"><span class="tape"></span>
+      <svg class="big" viewBox="0 0 48 48"><path d="M24 5C12 5 4 14 4 24s8 19 18 19c4 0 5-3 3-6-2-4 0-7 5-7h6c5 0 8-3 8-8C44 12 35 5 24 5z" fill="#F5E66D" stroke="#171717" stroke-width="2"/><circle cx="14" cy="22" r="3.500" fill="#F2A6B8"/><circle cx="22" cy="14" r="3.500" fill="#A9C9F2"/><circle cx="33" cy="16" r="3.500" fill="#A8D8C0"/></svg>
+      <h3>01. PAINTING</h3><p>Creative expression through colors, traditional painting, and visual experimentation.</p>
+      <span class="tag p">Colors</span><span class="tag y">Traditional</span></div>
+    <div class="card"><span class="tape"></span>
+      <svg class="big" viewBox="0 0 48 48"><rect x="4" y="13" width="40" height="27" rx="6" fill="#A9C9F2" stroke="#171717" stroke-width="2"/><path d="M16 13l3-6h10l3 6" fill="#fff" stroke="#171717" stroke-width="2"/><circle cx="24" cy="26" r="8" fill="#fff" stroke="#171717" stroke-width="2"/><circle cx="24" cy="26" r="3.500" fill="#171717"/></svg>
+      <h3>02. PHOTOGRAPHY</h3><p>An interest in capturing moments, exploring composition, and appreciating visual details.</p>
+      <span class="tag b">Composition</span><span class="tag g">Details</span></div>
+    <div class="card"><span class="tape"></span>
+      <svg class="big"><use href="#py"/></svg>
+      <h3>03. PROGRAMMING</h3><p>Exploring programming concepts, logical thinking, and software development through practical work.</p>
+      <span class="lg y"><svg><use href="#py"/></svg>Python</span><span class="lg b"><svg><use href="#c"/></svg>C</span><span class="lg b"><svg><use href="#cpp"/></svg>C++</span><span class="lg g">Programming Fundamentals</span><span class="lg p">Object-Oriented Programming</span></div>
+    <div class="card"><span class="tape"></span>
+      <svg class="big"><use href="#html"/></svg>
+      <h3>04. WEB DESIGN</h3><p>Learning to create structured, visually appealing, and responsive web experiences.</p>
+      <span class="lg y"><svg><use href="#html"/></svg>HTML5</span><span class="lg b"><svg><use href="#css"/></svg>CSS3</span><span class="lg p"><svg><use href="#js"/></svg>JavaScript</span></div>
   </div>
 </section>
 
-<section id="learning">
-  <h2>WHAT I'M LEARNING</h2>
-  <div class="two skills">
-    <div class="card"><h3>Programming</h3><span class="label pink">Beginner and learning</span>
-      <ul><li class="pink">C++ – Beginner</li><li class="pink">Programming Fundamentals</li><li class="yellow">Object-Oriented Programming – Learning</li><li class="pink">Basic Problem Solving</li><li class="pink">Debugging Basics</li></ul></div>
-    <div class="card"><h3>Web Development</h3><span class="label">Foundations</span>
-      <ul><li class="label">HTML</li><li class="label">CSS</li><li class="pink">JavaScript – Beginner</li><li class="label">Basic Web Page Development</li><li class="label">Responsive Design Fundamentals</li></ul></div>
-    <div class="card"><h3>Tools &amp; Technical Knowledge</h3><span class="label yellow">Familiar with</span>
-      <ul><li class="yellow">Visual Studio Code</li><li class="yellow">Basic understanding of AI concepts</li><li class="yellow">Programming environments and compilers</li></ul></div>
+<section id="interests">
+  <span class="hand">on my mind lately</span>
+  <h2 class="h">CURRENTLY INTO</h2>
+  <div class="coll">
+    <div class="card"><span class="tape"></span>
+      <svg class="v" viewBox="0 0 300 130"><rect width="300" height="130" fill="#EAF2FC"/><rect x="95" y="30" width="60" height="50" rx="10" fill="#fff" stroke="#171717" stroke-width="2.500"/><circle cx="113" cy="52" r="7" fill="#F5E66D" stroke="#171717" stroke-width="2"/><circle cx="138" cy="52" r="7" fill="#F2A6B8" stroke="#171717" stroke-width="2"/><path d="M110 68h30M125 30V16" stroke="#171717" stroke-width="2.500"/><circle cx="125" cy="14" r="4" fill="#E0503F"/><rect x="105" y="84" width="40" height="30" rx="6" fill="#A8D8C0" stroke="#171717" stroke-width="2.500"/><path d="M165 55h50l10-20h40M165 100h60l12 15h35M200 70h60" stroke="#2a8a5e" stroke-width="2" fill="none"/><circle cx="265" cy="35" r="5" fill="#F5E66D" stroke="#171717"/><circle cx="270" cy="115" r="5" fill="#F2A6B8" stroke="#171717"/><circle cx="260" cy="70" r="5" fill="#A9C9F2" stroke="#171717"/></svg>
+      <h3>ROBOTICS</h3><p>Interested in exploring robotics, electronics, and the relationship between hardware, software, and intelligent systems.</p><span class="tag b">Electronics</span><span class="tag g">Hardware + Software</span></div>
+    <div class="card"><span class="tape"></span>
+      <svg class="v" viewBox="0 0 300 130"><rect width="300" height="130" rx="8" fill="#1f1f1f"/><rect width="300" height="20" fill="#e9e9e4"/><g fill="#F2A6B8"><rect x="14" y="34" width="34" height="8" rx="3"/><rect x="14" y="74" width="34" height="8" rx="3"/></g><g fill="#A8D8C0"><rect x="56" y="34" width="70" height="8" rx="3"/><rect x="40" y="54" width="90" height="8" rx="3"/></g><g fill="#F5E66D"><rect x="134" y="34" width="50" height="8" rx="3"/><rect x="56" y="74" width="60" height="8" rx="3"/></g><g fill="#A9C9F2"><rect x="138" y="54" width="60" height="8" rx="3"/><rect x="40" y="94" width="80" height="8" rx="3"/></g></svg>
+      <h3>PROGRAMMING</h3><p>Enjoy solving problems, experimenting with code, and learning how software works behind the scenes.</p><span class="tag y">Problem solving</span></div>
+    <div class="card"><span class="tape"></span>
+      <svg class="v" viewBox="0 0 300 130"><rect width="300" height="130" fill="#FDECEF"/><path d="M110 22c-40 0-70 22-70 52s26 40 52 40c14 0 14-12 8-20-6-10 2-18 14-18h24c22 0 36-12 36-30 0-16-28-24-64-24z" fill="#F5E66D" stroke="#171717" stroke-width="2.500"/><circle cx="82" cy="52" r="8" fill="#F2A6B8" stroke="#171717" stroke-width="2"/><circle cx="116" cy="42" r="8" fill="#A9C9F2" stroke="#171717" stroke-width="2"/><circle cx="150" cy="56" r="8" fill="#A8D8C0" stroke="#171717" stroke-width="2"/><path d="M200 112l70-82" stroke="#8a5a2b" stroke-width="7" stroke-linecap="round"/><path d="M268 32l8-10" stroke="#171717" stroke-width="5" stroke-linecap="round"/></svg>
+      <h3>PAINTING</h3><p>Exploring creativity through colors, traditional art, and personal artistic expression.</p><span class="tag p">Traditional art</span></div>
+    <div class="card"><span class="tape"></span>
+      <svg class="v" viewBox="0 0 300 130"><rect width="300" height="130" fill="#FFFDF2"/><text x="14" y="82" font-family="Bebas Neue,Impact" font-size="86" fill="#171717">Aa</text><rect x="130" y="24" width="70" height="70" rx="12" fill="#A9C9F2" stroke="#171717" stroke-width="2.500"/><circle cx="235" cy="60" r="32" fill="#F2A6B8" stroke="#171717" stroke-width="2.500"/><path d="M130 110h160" stroke="#171717" stroke-width="2" stroke-dasharray="5 4"/><rect x="266" y="14" width="12" height="12" rx="2" fill="#fff" stroke="#171717"/></svg>
+      <h3>DESIGNING</h3><p>Interested in typography, visual composition, layouts, and creating engaging digital experiences.</p><span class="tag g">Typography</span><span class="tag y">Layouts</span></div>
   </div>
 </section>
 
-<section id="contact" class="contact">
-  <h2>LET'S CONNECT</h2>
-  <p class="hand">Have something interesting to discuss? Let's connect!</p>
-  <div class="links">
-    <a class="btn" href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=zainiiixo@gmail.com" target="_blank" rel="noopener">✉ Email: zainiiixo@gmail.com</a>
-    <a class="btn" href="https://www.linkedin.com/in/zainab-nafees-84b8a63a1" target="_blank" rel="noopener">LinkedIn: Zainab Nafees</a>
+<section id="projects">
+  <span class="hand">things I’ve made</span>
+  <h2 class="h">FEATURED WORKS</h2>
+  <div class="proj">
+    <article class="pj k1"><span class="num">01</span><span class="cat">University Project | Object-Oriented Programming</span>
+      <svg viewBox="0 0 300 180" role="img" aria-label="Illustration of a hospital dashboard"><rect width="300" height="180" fill="#EAF2FC"/><rect x="30" y="14" width="240" height="140" rx="10" fill="#fff" stroke="#171717" stroke-width="3"/><rect x="38" y="22" width="50" height="124" rx="6" fill="#A9C9F2"/><path d="M58 40h10v-8h10v8h10v10H78v8H68v-8H58z" transform="translate(-10 4)" fill="#fff" stroke="#171717" stroke-width="2"/><g fill="#171717" opacity=".6"><rect x="46" y="86" width="34" height="5" rx="2"/><rect x="46" y="100" width="34" height="5" rx="2"/><rect x="46" y="114" width="34" height="5" rx="2"/></g><rect x="98" y="24" width="64" height="28" rx="6" fill="#F5E66D"/><rect x="168" y="24" width="64" height="28" rx="6" fill="#A8D8C0"/><rect x="98" y="60" width="164" height="14" rx="4" fill="#F2A6B8"/><rect x="98" y="80" width="164" height="10" rx="4" fill="#eee"/><rect x="98" y="96" width="164" height="10" rx="4" fill="#eee"/><path d="M98 138l30-20 24 10 32-26 40 18 38-16" stroke="#E0503F" stroke-width="3" fill="none"/><rect x="120" y="156" width="60" height="14" rx="3" fill="#171717"/><rect x="100" y="168" width="100" height="6" rx="3" fill="#171717"/></svg>
+      <h3>HOSPITAL MANAGEMENT SYSTEM</h3>
+      <p>Developed a Hospital Management System as a university project to apply Object-Oriented Programming principles in a practical software application. The project focused on organizing hospital-related information and implementing structured management functionality.</p><span class="tag y">OOP</span></article>
+    <article class="pj k2"><span class="num">02</span><span class="cat">University Project | 2D Game Development</span>
+      <svg viewBox="0 0 300 180" role="img" aria-label="Pixel-art game scene"><rect width="300" height="180" fill="#EEE"/><rect x="24" y="12" width="252" height="130" rx="10" fill="#1f1f1f" stroke="#171717" stroke-width="3"/><g fill="#A8D8C0"><rect x="40" y="110" width="220" height="16"/></g><g fill="#7ab899"><rect x="40" y="118" width="220" height="8"/></g><rect x="120" y="82" width="50" height="10" fill="#A9C9F2"/><rect x="200" y="62" width="40" height="10" fill="#A9C9F2"/><path d="M180 110l8-14 8 14zM196 110l8-14 8 14z" fill="#F2A6B8"/><g><rect x="60" y="86" width="16" height="16" fill="#F5E66D"/><rect x="64" y="90" width="3" height="4" fill="#171717"/><rect x="70" y="90" width="3" height="4" fill="#171717"/><rect x="62" y="102" width="5" height="8" fill="#F5E66D"/><rect x="70" y="102" width="5" height="8" fill="#F5E66D"/></g><text x="40" y="34" font-family="Space Mono,monospace" font-size="11" fill="#F5E66D">LIVES ♥♥♥</text><rect x="100" y="146" width="100" height="10" rx="3" fill="#171717"/><rect x="80" y="156" width="140" height="10" rx="4" fill="#171717"/></svg>
+      <h3>DIE AGAIN</h3>
+      <p>Designed and developed Die Again, a 2D game using the Raylib library as part of a university project. The project involved implementing game logic, working with game mechanics, and creating an interactive gaming experience.</p><span class="tag p">Raylib</span></article>
+    <article class="pj k3"><span class="num">03</span><span class="cat">Electronics | Practical Project</span>
+      <svg viewBox="0 0 300 180" role="img" aria-label="Breadboard with logic gate chips, resistors, LEDs, a push button, a capacitor and jumper wires"><defs><pattern id="h" width="10" height="10" patternUnits="userSpaceOnUse"><rect x="3" y="3" width="4" height="4" rx="1" fill="#8d8b80"/></pattern><pattern id="pn" width="10" height="6" patternUnits="userSpaceOnUse"><rect x="2" width="6" height="6" fill="#c9c9c9"/></pattern></defs><rect width="300" height="180" fill="#FFFDF2"/><rect x="14" y="10" width="272" height="160" rx="12" fill="#F4F1E6" stroke="#171717" stroke-width="3"/><rect x="26" y="20" width="248" height="14" fill="url(#h)"/><rect x="26" y="146" width="248" height="14" fill="url(#h)"/><path d="M26 18h248M26 144h248" stroke="#E0503F" stroke-width="2"/><path d="M26 36h248M26 162h248" stroke="#2a6fd0" stroke-width="2"/><rect x="26" y="44" width="248" height="40" fill="url(#h)"/><rect x="26" y="96" width="248" height="40" fill="url(#h)"/><rect x="26" y="86" width="248" height="8" fill="#d9d4c2"/><path d="M34 56h10M66 56h10M150 118h10M182 118h10" stroke="#888" stroke-width="2"/><g stroke="#171717"><rect x="44" y="52" width="22" height="8" rx="3" fill="#d9a066"/><rect x="160" y="114" width="22" height="8" rx="3" fill="#d9a066"/></g><path d="M49 52v8M54 52v8M59 52v8M165 114v8M170 114v8M175 114v8" stroke-width="2" stroke="#6a2c91"/><path d="M49 52v8M165 114v8" stroke="#E0503F" stroke-width="2"/><path d="M59 52v8M175 114v8" stroke="#c9a227" stroke-width="2"/><rect x="40" y="72" width="78" height="6" fill="url(#pn)"/><rect x="40" y="102" width="78" height="6" fill="url(#pn)"/><rect x="40" y="78" width="78" height="24" rx="3" fill="#222"/><circle cx="48" cy="90" r="3" fill="#555"/><text x="84" y="94" text-anchor="middle" font-family="Space Mono" font-size="9" fill="#A8D8C0">AND</text><rect x="138" y="72" width="78" height="6" fill="url(#pn)"/><rect x="138" y="102" width="78" height="6" fill="url(#pn)"/><rect x="138" y="78" width="78" height="24" rx="3" fill="#222"/><circle cx="146" cy="90" r="3" fill="#555"/><text x="182" y="94" text-anchor="middle" font-family="Space Mono" font-size="9" fill="#F5E66D">OR</text><rect x="168" y="46" width="20" height="20" rx="3" fill="#333" stroke="#171717" stroke-width="2"/><circle cx="178" cy="56" r="5" fill="#F2A6B8"/><path d="M226 66v-6a7 7 0 0114 0v6z" fill="#E0503F" stroke="#171717" stroke-width="2"/><path d="M229 66v10M237 66v8" stroke="#999" stroke-width="2"/><path d="M246 66v-6a7 7 0 0114 0v6z" fill="#4cc38a" stroke="#171717" stroke-width="2"/><path d="M249 66v10M257 66v8" stroke="#999" stroke-width="2"/><path d="M236 128v-6a7 7 0 0114 0v6z" fill="#F5E66D" stroke="#171717" stroke-width="2"/><path d="M239 128v8M247 128v6" stroke="#999" stroke-width="2"/><rect x="262" y="108" width="12" height="20" rx="3" fill="#2a6fd0" stroke="#171717" stroke-width="2"/><rect x="263" y="109" width="4" height="18" fill="#9bb9ea"/><g fill="none" stroke-width="3.500" stroke-linecap="round"><path d="M52 36V72" stroke="#E0503F"/><path d="M108 108V144" stroke="#2a6fd0"/><path d="M126 72C126 50 158 58 160 38" stroke="#f08a24"/><path d="M196 108C196 126 176 126 176 144" stroke="#8a4fc8"/><path d="M96 72C96 58 120 58 120 48" stroke="#2fa86b"/><path d="M206 72C206 62 222 72 228 60" stroke="#171717" stroke-width="2.500"/><path d="M130 108C130 130 100 124 96 138" stroke="#e8b923"/></g></svg>
+      <h3>LOGIC GATES ON A BREADBOARD</h3>
+      <p>Built and tested working logic gate circuits using a physical breadboard, exploring fundamental digital logic operations and understanding how electronic components work together.</p><span class="tag b">Digital logic</span></article>
+    <article class="pj k4"><span class="num">04</span><span class="cat">Electronics | Practical Project</span>
+      <svg viewBox="0 0 300 180" role="img" aria-label="Breadboard wired to a miniature traffic light with red, yellow and green LEDs, resistors, a chip, a button and a capacitor"><defs><pattern id="h2" width="10" height="10" patternUnits="userSpaceOnUse"><rect x="3" y="3" width="4" height="4" rx="1" fill="#8d8b80"/></pattern><pattern id="pn2" width="10" height="6" patternUnits="userSpaceOnUse"><rect x="2" width="6" height="6" fill="#c9c9c9"/></pattern></defs><rect width="300" height="180" fill="#EAF2FC"/><rect x="120" y="4" width="60" height="54" rx="10" fill="#222" stroke="#171717" stroke-width="2"/><circle cx="150" cy="16" r="8" fill="#E0503F"/><circle cx="150" cy="31" r="8" fill="#F5E66D"/><circle cx="150" cy="46" r="8" fill="#4cc38a"/><rect x="14" y="62" width="272" height="112" rx="12" fill="#F4F1E6" stroke="#171717" stroke-width="3"/><rect x="26" y="70" width="248" height="12" fill="url(#h2)"/><rect x="26" y="154" width="248" height="12" fill="url(#h2)"/><path d="M26 68h248M26 152h248" stroke="#E0503F" stroke-width="2"/><path d="M26 84h248M26 168h248" stroke="#2a6fd0" stroke-width="2"/><rect x="26" y="90" width="248" height="24" fill="url(#h2)"/><rect x="26" y="122" width="248" height="24" fill="url(#h2)"/><rect x="26" y="114" width="248" height="8" fill="#d9d4c2"/><rect x="110" y="101" width="80" height="6" fill="url(#pn2)"/><rect x="110" y="129" width="80" height="6" fill="url(#pn2)"/><rect x="110" y="107" width="80" height="22" rx="3" fill="#222"/><circle cx="118" cy="118" r="3" fill="#555"/><rect x="128" y="114" width="54" height="3" fill="#F2A6B8"/><rect x="128" y="119" width="34" height="3" fill="#A9C9F2"/><path d="M30 98h8M60 98h8M200 98h8M232 98h8" stroke="#888" stroke-width="2"/><g stroke="#171717"><rect x="38" y="94" width="22" height="8" rx="3" fill="#d9a066"/><rect x="208" y="94" width="22" height="8" rx="3" fill="#d9a066"/></g><path d="M43 94v8M48 94v8M53 94v8M213 94v8M218 94v8M223 94v8" stroke="#6a2c91" stroke-width="2"/><path d="M43 94v8M213 94v8" stroke="#E0503F" stroke-width="2"/><path d="M53 94v8M223 94v8" stroke="#c9a227" stroke-width="2"/><path d="M32 144v-8a6 6 0 0112 0v8z" fill="#E0503F" stroke="#171717" stroke-width="2"/><path d="M52 144v-8a6 6 0 0112 0v8z" fill="#F5E66D" stroke="#171717" stroke-width="2"/><path d="M72 144v-8a6 6 0 0112 0v8z" fill="#4cc38a" stroke="#171717" stroke-width="2"/><rect x="216" y="124" width="18" height="18" rx="3" fill="#333" stroke="#171717" stroke-width="2"/><circle cx="225" cy="133" r="5" fill="#F2A6B8"/><rect x="254" y="122" width="12" height="20" rx="3" fill="#2a6fd0" stroke="#171717" stroke-width="2"/><rect x="255" y="123" width="4" height="18" fill="#9bb9ea"/><g fill="none" stroke-width="3.500" stroke-linecap="round"><path d="M138 56V101" stroke="#E0503F"/><path d="M150 56V101" stroke="#e8b923"/><path d="M162 56V101" stroke="#2fa86b"/><path d="M26 84V94" stroke="#2a6fd0"/><path d="M100 129C100 146 76 138 78 146" stroke="#8a4fc8"/><path d="M180 129C180 148 216 134 220 142" stroke="#171717" stroke-width="2.500"/><path d="M190 101C190 86 250 96 250 72" stroke="#f08a24"/></g></svg>
+      <h3>TRAFFIC LIGHT SIGNAL CIRCUIT</h3>
+      <p>Assembled a working traffic light signal circuit using a breadboard and electronic components. The project explored circuit connections and the practical implementation of a basic traffic light control system.</p><span class="tag g">Circuits</span></article>
   </div>
 </section>
-</main>
-<footer class="hand">Zainab, still learning, one page at a time ♡</footer>
+
+<section id="contact">
+  <svg class="smile" viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="46" fill="#F5E66D" stroke="#171717" stroke-width="3"/><circle cx="35" cy="40" r="6" fill="#171717"/><circle cx="65" cy="40" r="6" fill="#171717"/><path d="M26 58c6 18 42 18 48 0" stroke="#171717" stroke-width="5" fill="none" stroke-linecap="round"/></svg>
+  <h2 class="h" style="margin-bottom:10px">LET’S TALK</h2>
+  <p style="max-width:50ch;margin:0 auto">Have an idea, want to collaborate, or just want to connect? Feel free to reach out. I’d love to hear from you!</p>
+  <div class="cta">
+    <a class="link" href="mailto:zainiiixo@gmail.com"><svg viewBox="0 0 40 40"><rect x="3" y="8" width="34" height="24" rx="6" fill="#F2A6B8" stroke="#171717" stroke-width="2"/><path d="M5 12l15 12 15-12" fill="none" stroke="#171717" stroke-width="2"/></svg><span><small>EMAIL</small>zainiiixo@gmail.com</span></a>
+    <a class="link" href="https://www.linkedin.com/in/zainab-nafees-84b8a63a1" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 40 40"><rect x="3" y="3" width="34" height="34" rx="7" fill="#0A66C2"/><text x="20" y="29" text-anchor="middle" font-family="Arial" font-weight="700" font-size="20" fill="#fff">in</text></svg><span><small>LINKEDIN</small>LinkedIn Profile</span></a>
+  </div>
+  <div class="thanks">THANK YOU FOR VISITING!</div>
+  <span class="hand">Keep learning. Keep creating. Stay curious.</span>
+</section>
+
+<script>
+const nv=document.getElementById('nv'),bg=document.getElementById('bg');
+bg.onclick=()=>{const o=nv.classList.toggle('open');bg.setAttribute('aria-expanded',o)};
+nv.querySelectorAll('a').forEach(a=>a.onclick=()=>{nv.classList.remove('open');bg.setAttribute('aria-expanded',false)});
+const links=[...nv.querySelectorAll('a')];
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){links.forEach(l=>l.classList.toggle('on',l.getAttribute('href')==='#'+e.target.id))}}),{rootMargin:'-40% 0px -55% 0px'});
+document.querySelectorAll('section').forEach(s=>io.observe(s));
+</script>
 </body>
 </html>
+
